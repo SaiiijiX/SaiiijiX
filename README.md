@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I'm Josh Gabriel Junsay
+🎓 BSIT Student at STI Global City  
+💻 Aspiring Full Stack Developer  
+🌱 Currently learning HTML, CSS, and JavaScript  
+🚀 Working on my portfolio website  
 
-<!--
-**SaiiijiX/SaiiijiX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔧 Tech Stack
+- Frontend: HTML, CSS, JavaScript  
+- Backend: (soon) Node.js, Express  
+- Database: (soon) MongoDB  
+- Tools: Git, GitHub, VS Code  
 
-Here are some ideas to get you started:
+### 📫 Contact
+📧 joshjunsay2@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
